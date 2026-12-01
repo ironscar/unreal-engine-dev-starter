@@ -1,5 +1,13 @@
 # Painting Fundamentals
 
+## Handy Shortcuts (Photoshop)
+
+- Create/Release Clipping Mask `Alt + Ctrl + G`
+- Flip canvas horizontally `Alt + Ctrl + H`
+- Remove any selections `Ctrl + D`
+- Group layers `Ctrl + G`
+- Lock layer `Ctrl + /`
+
 ## Brush settings (Photoshop)
 
 ### Brush tip settings
@@ -40,7 +48,7 @@
 
 ---
 
-## Layer types
+## Layer types (Photoshop)
 
 - `Multiply` is useful when we want everything to get darker by the same amount, such as for shadows
 - `Exclusion` is useful for blending things in a specific way, so far only been handy for blending paint into skin
